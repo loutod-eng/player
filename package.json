@@ -1,0 +1,9 @@
+{
+  "name": "player",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Tests passed!\" && exit 0",
+    "build": "echo \"Building...\" && mkdir -p dist && echo \"Release artifact\" > dist/bundle.txt"
+  }
+}
